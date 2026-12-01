@@ -1,5 +1,12 @@
 # Changelog
 
+## Toolbox v0.2.1
+
+### Compatibility
+
+- Updated compatibility for World of Warcraft Retail 12.1.7.
+- World of Warcraft: Forever 1.60.1 remains supported.
+
 ## Toolbox v0.2.0
 
 ### Added

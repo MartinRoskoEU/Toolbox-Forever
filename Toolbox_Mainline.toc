@@ -1,8 +1,8 @@
-## Interface: 120105
+## Interface: 120107
 ## Title: Toolbox
 ## Notes: Developer toolbox for World of Warcraft Retail
 ## Author: Nendis
-## Version: 0.2.0
+## Version: 0.2.1
 ## SavedVariables: ToolboxDB
 ## IconTexture: Interface\AddOns\Toolbox\Assets\toolbox_icon_128.png
 ## AddonCompartmentFunc: Toolbox_OnAddonCompartmentClick

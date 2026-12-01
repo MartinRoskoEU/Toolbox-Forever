@@ -97,7 +97,7 @@ Toolbox/
 
 ## Development notes
 
-- The manifests declare interface versions `120105` for Retail and `16001` for Forever. Both declare addon version `0.2.0`.
+- Toolbox v0.2.1 supports World of Warcraft Retail 12.1.7 (Interface `120107`) and World of Warcraft: Forever 1.60.1 (Interface `16001`).
 - Source files use the World of Warcraft Lua 5.1 environment and Blizzard UI APIs.
 - Both TOC manifests list the same source files in the same load order; keep them synchronized when adding source files that must load at startup.
 - The API Browser loads Blizzard API documentation from the running client, the Atlas Browser uses `C_Texture.GetAtlasElements()`, and the Sound Browser reads the client's `SOUNDKIT` table. No client-specific catalogs are bundled.
